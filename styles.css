@@ -1,0 +1,158 @@
+/* Problem 2: Custom fonts */
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+}
+
+/* Problem 2: Custom fonts */
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* Problem 2: <header> background image */
+header {
+    background-image: url('images/pokeball.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 60px 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+/* Problem 2: <section> background colors */
+section {
+    padding: 40px 0;
+}
+
+#basic-info {
+    background-color: #e3f2fd;
+}
+
+#evolution {
+    background-color: #fff3e0;
+}
+
+#stats {
+    background-color: #f3e5f5;
+}
+
+#moves {
+    background-color: #e8f5e9;
+}
+
+/* Problem 2: Navbar link decoration */
+.nav-link {
+    color: white !important;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+
+.nav-link:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+/* Problem 3: Task buttons bar */
+#task-buttons-bar {
+    background-color: #424242;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.task-btn {
+    margin: 5px;
+}
+
+/* Hidden element */
+.hidden {
+    display: none;
+}
+
+/* Type colors  */
+.type-fighting { background-color: #ff9800; color: white; }
+.type-bug { background-color: #cddc39; }
+.type-grass { background-color: #4caf50; color: white; }
+.type-electric { background-color: #ffeb3b; }
+.type-fairy { background-color: #f8bbd0; }
+.type-ghost { background-color: #9c27b0; color: white; }
+.type-steel { background-color: #9e9e9e; color: white; }
+.type-fire { background-color: #f44336; color: white; }
+.type-water { background-color: #2196f3; color: white; }
+.type-ice { background-color: #87ceeb; }
+.type-dark { background-color: #212121; color: white; }
+.type-psychic { background-color: #ff4081; color: white; }
+
+/* Comments section */
+.comment-item {
+    border-left: 4px solid;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+}
+
+.comment-red { border-color: #f44336; }
+.comment-green { border-color: #4caf50; }
+.comment-yellow { border-color: #ffeb3b; }
+.comment-blue { border-color: #2196f3; }
+
+/* Problem 3 Task 2: Spotlight Area */
+.spotlight-container {
+    position: fixed;        /* Fixed position - stays on screen while scrolling */
+    top: 100px;             /* 100px from top */
+    right: 20px;            /* 20px from right */
+    width: 250px;           /* Width 250px */
+    background-color: #fff3cd;
+    border: 2px solid #ffc107;
+    border-radius: 10px;   
+    padding: 15px;       
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);  /* Shadow effect */
+    z-index: 1040;          /* Higher than navbar 1030 */
+    max-height: 400px;      /* Maximum height */
+    overflow-y: auto;       /* Show scrollbar if content exceeds height */
+}
+
+.spotlight-container h5 {
+    margin-bottom: 10px;
+    color: #856404;
+    border-bottom: 2px solid #ffc107;
+    padding-bottom: 5px;
+}
+
+/* Spotlight item styling */
+.spotlight-item {
+    background-color: white;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border-left: 3px solid #ffc107;
+    word-wrap: break-word;  /* Wrap long words */
+    font-size: 14px;
+}
+
+footer {
+    background-color: #263238;
+    color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+/* Stat bars */
+.stat-bar {
+    background-color: #e0e0e0;
+    height: 25px;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+}
+
+.stat-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4caf50, #8bc34a);
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    color: white;
+    font-weight: bold;
+}

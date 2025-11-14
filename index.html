@@ -1,0 +1,619 @@
+<!-- This is a Assignment from CUHK CSCI2720-->
+
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--For responsive design-->
+    <title>Greninja - The Ninja Pokémon</title>
+    <link rel="icon" type="image/png" href="images/Poké_Ball_icon.svg.png">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- ESTR Try-->
+    <link rel="stylesheet" href="(Optional)  Problem 2E & 7E/styles_e.css">
+</head>
+<body>
+    <!-- Problem 1: <header> -->
+    <header>
+        <div class="container text-center">
+            <h1 class="display-3"><i class="bi bi-droplet-fill"></i> Greninja</h1>
+        </div>
+    </header>
+
+    <!-- Problem 1: <nav> -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand logo" href="#"> <!--Add one more class which is logo to achieve the animation effect-->
+                <!-- Problem 2: Bootstrap navbar with decorated links -->
+                <i class="bi bi-star-fill"></i> Greninja Info
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#basic-info">Basic Info</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#evolution">Evolution</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#stats">Stats</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#moves">Moves</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#comments">Comments</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Problem 1: <main> -->
+    <main class="container my-4">
+        
+        <!-- Problem 3 Task 0: Show/Hide button for task buttons -->
+        <div class="text-center my-3">
+            <button id="toggle-tasks-btn" class="btn btn-primary btn-lg">
+                <i class="bi bi-tools"></i> Show
+            </button>
+        </div>
+        
+        <!-- Problem 3: Task buttons bar (hidden by default) -->
+        <div id="task-buttons-bar" style="display: none;">
+            <div class="text-center">
+                <h5 class="text-white mb-3">Problem 3: Dynamic Feature Controls</h5>
+                <!-- Problem 3 Task 1: Font size buttons -->
+                <button id="font-increase-btn" class="btn btn-warning task-btn">
+                    <i class="bi bi-plus-circle"></i> Task 1: Font Size +
+                </button>
+                <button id="font-decrease-btn" class="btn btn-warning task-btn">
+                    <i class="bi bi-dash-circle"></i> Task 1: Font Size -
+                </button>
+                
+                <!-- Problem 3 Task 2: Spotlight button -->
+                <button id="spotlight-btn" class="btn btn-info task-btn">
+                    <i class="bi bi-star"></i> Task 2: Spotlight
+                </button>
+                
+                <!-- Problem 3 Task 3: Bootstrap Modal button -->
+                <button id="show-time-btn" class="btn btn-success task-btn" data-bs-toggle="modal" data-bs-target="#timeModal">
+                    <i class="bi bi-clock"></i> Task 3: Bootstrap
+                </button>
+            </div>
+        </div>
+        
+        <!-- Problem 1: <section> -->
+        <!-- Problem 2: Bootstrap Grid System -->
+        <section id="basic-info">
+            <div class="container">
+                <h2 class="mb-4"><i class="bi bi-info-circle-fill"></i> Basic Information</h2>
+                <div class="row">
+                    <!-- Problem 2: Bootstrap column -->
+                    <div class="col-md-6 mb-4">
+                        <!-- Problem 1: Image -->
+                        <img src="images/Greninja.png" alt="Greninja" style="margin-left: 110px;">
+                    </div>
+                    <div class="col-md-6">
+                        <!-- Problem 1: List -->
+                        <ul class="list-group">
+                            <li class="list-group-item"><strong>Number:</strong> 658</li>
+                            <li class="list-group-item"><strong>Category:</strong> Ninja Pokémon</li>
+                            <li class="list-group-item"><strong>Type:</strong> <span class="badge bg-primary">Water</span> <span class="badge bg-dark">Dark</span></li>
+                            <li class="list-group-item"><strong>Abilities:</strong> Torrent (Hidden: Protean)</li>
+                            <li class="list-group-item"><strong>Height:</strong> 1.5m</li>
+                            <li class="list-group-item"><strong>Weight:</strong> 40.0 kg</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="mt-4">
+                    <h4><img src="images/Kalos Pokedex.png" alt="Kalos Pokedex" style="width: 30px; height: 30px; border-radius: 5px; vertical-align: middle; margin-right: 8px;">Pokédex Entry</h4>
+                    <div class="table-responsive">
+                        <table class="table table-bordered">
+                            <tbody>
+                                <tr>
+                                    <td style="background-color: #2196f3; color: white; width: 150px; vertical-align: middle; text-align: center;"><strong>X</strong></td>
+                                    <td>It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color: #f44336; color: white; vertical-align: middle; text-align: center;"><strong>Y</strong></td>
+                                    <td>It appears and vanishes with a ninja's grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color: #cddc39; vertical-align: middle; text-align: center;"><strong>Legends: Z-A</strong></td>
+                                    <td>It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Problem 1: <section> -->
+        <section id="evolution">
+            <div class="container">
+                <h2 class="mb-4"><i class="bi bi-arrow-repeat"></i> Evolution & Forms</h2>
+                
+                <h3>Standard Evolution Line</h3>
+                <div class="row text-center mb-5 align-items-center">
+                    <div class="col-md-3">
+                        <img src="images/Froakie.png" alt="Froakie" class="img-fluid" style="max-height: 150px;">
+                        <h5>Froakie</h5>
+                        <p>Start / Level 1</p>
+                    </div>
+                    <div class="col-md-1">
+                        <h1 style="color: #424242;"><i class="bi bi-arrow-right"></i></h1>
+                        <p><small>Level 16</small></p>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="images/Frogadier.png" alt="Frogadier" class="img-fluid" style="max-height: 150px;">
+                        <h5>Frogadier</h5>
+                        <p>Level 16</p>
+                    </div>
+                    <div class="col-md-1">
+                        <h1 style="color: #424242;"><i class="bi bi-arrow-right"></i></h1>
+                        <p><small>Level 36</small></p>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="images/Greninja.png" alt="Greninja" class="img-fluid" style="max-height: 150px;">
+                        <h5>Greninja</h5>
+                        <p>Level 36</p>
+                    </div>
+                </div>
+                
+                <h3>Special Forms</h3>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="card">
+                            <img src="images/Greninja-Mega.png.webp" class="card-img-top" alt="Mega Greninja">
+                            <div class="card-body">
+                                <h5 class="card-title">Mega Greninja</h5>
+                                <p class="card-text">
+                                    Since Legends: Z-A adds Greninja's Mega form so if you got a Greninjite (Greninja Mega Stone) and held by a Greninja, allows it to Mega Evolve into Mega Greninja if its Trainer has a Key Stone. </p>
+                                <p class="card-text">The acquisition is reach Rank K in Ranked Battles Season.</p>
+                                <img src="images/Greninjite_Greninja_MegaStone.png" alt="Greninjite (Greninja Mega Stone)" style="max-width: 80px;">Greninjite (Greninja Mega Stone)
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card">
+                            <img src="images/Greninja-Ash.png" class="card-img-top" alt="Ash-Greninja">
+                            <div class="card-body">
+                                <h5 class="card-title">Ash-Greninja</h5>
+                                <p class="card-text">
+                                    In TV Show Pokémon XYZ, main character Ash had a Greninjite which having the abilities Battle Bond which can change into the form Ash-Greninja.
+                                </p>
+                                <p class="card-text">
+                                    This form only had been including in the Game Series Sun and Moon which transfer from Pokémon Sun and Pokémon Moon Special Demo Version and will change into Ash-Greninja from when Greninja defeats an enemy Pokémon. In the series Scarlet and Violet you can also get a Battle Bond Greninja from Pokémon HOME but the appearance won't change into Ash-Greninja.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3 class="mt-4">How to Obtain</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5>Pokémon X & Y</h5>
+                        <!-- Problem 1: List -->
+                        <ul>
+                            <li>Choose Froakie from <strong>Tierno</strong> in Aquacorde Town</li>
+                            <li>Receive from <strong>Shauna</strong> in Vaniville Town after becoming Champion (if chose Chespin)</li>
+                        </ul>
+                        <div class="d-flex justify-content-around">
+                            <div class="text-center">
+                                <img src="images/Tierno.png" alt="Tierno" style="max-height: 100px;">
+                                <p class="mb-0"><small>Tierno</small></p>
+                            </div>
+                            <div class="text-center">
+                                <img src="images/Shauna.png" alt="Shauna" style="max-height: 100px;">
+                                <p class="mb-0"><small>Shauna</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pokémon Legends: Z-A</h5>
+                        <ul>
+                            <li>Complete side mission 009</li>
+                            <li>Catch in Wild Zone 16</li>
+                        </ul>
+                        <div class="text-center mt-3">
+                            <img src="images/wild_zone_16_froakie.webp" alt="Wild Zone 16 Froakie" class="img-fluid rounded shadow" style="max-height: 200px;">
+                            <p class="mb-0"><small>Wild Zone 16 Froakie</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Problem 1: <section> -->
+        <section id="stats">
+            <div class="container">
+                <h2 class="mb-4"><i class="bi bi-bar-chart-fill"></i> Stats</h2>
+                
+                <!-- Problem 1: Table -->
+                <h3>Regular Greninja</h3>
+                <div class="table-responsive mb-5">
+                    <table class="table table-bordered">
+                        <thead style="background-color: #64b5f6; color: white;">
+                            <tr>
+                                <th rowspan="2" style="vertical-align: middle;">Stat</th>
+                                <th rowspan="2" style="vertical-align: middle; background-color: #64b5f6;">Base</th>
+                                <th colspan="2" class="text-center">Range</th>
+                            </tr>
+                            <tr>
+                                <th>At Lv. 50</th>
+                                <th>At Lv. 100</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="background-color: #c8e6c9;">
+                                <td><strong>HP:</strong></td>
+                                <td style="background-color: #c8e6c9; color: black;"><strong>72</strong></td>
+                                <td>132 - 179</td>
+                                <td>254 - 348</td>
+                            </tr>
+                            <tr style="background-color: #fff9c4;">
+                                <td><strong>Attack:</strong></td>
+                                <td style="background-color: #fff9c4; color: black;"><strong>95</strong></td>
+                                <td>90 - 161</td>
+                                <td>175 - 317</td>
+                            </tr>
+                            <tr style="background-color: #ffccbc;">
+                                <td><strong>Defense:</strong></td>
+                                <td style="background-color: #ffccbc; color: black;"><strong>67</strong></td>
+                                <td>64 - 130</td>
+                                <td>125 - 256</td>
+                            </tr>
+                            <tr style="background-color: #b3e5fc;">
+                                <td><strong>Sp. Atk:</strong></td>
+                                <td style="background-color: #b3e5fc; color: black;"><strong>103</strong></td>
+                                <td>97 - 170</td>
+                                <td>189 - 335</td>
+                            </tr>
+                            <tr style="background-color: #d1c4e9;">
+                                <td><strong>Sp. Def:</strong></td>
+                                <td style="background-color: #d1c4e9; color: black;"><strong>71</strong></td>
+                                <td>68 - 135</td>
+                                <td>132 - 265</td>
+                            </tr>
+                            <tr style="background-color: #f8bbd0;">
+                                <td><strong>Speed:</strong></td>
+                                <td style="background-color: #f8bbd0; color: black;"><strong>122</strong></td>
+                                <td>114 - 191</td>
+                                <td>224 - 377</td>
+                            </tr>
+                            <tr style="background-color: #90caf9;">
+                                <td><strong>Total:</strong></td>
+                                <td style="background-color: #90caf9; color: black;"><strong>530</strong></td>
+                                <td colspan="2"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-muted"><small>Minimum stats are calculated with 0 EVs, IVs of 0, and (if applicable) a hindering nature.<br>
+                    Maximum stats are calculated with 252 EVs, IVs of 31, and (if applicable) a helpful nature.</small></p>
+                </div>
+                
+                <!-- Mega Greninja Stats -->
+                <h3 class="mt-5">Mega Greninja</h3>
+                <div class="table-responsive mb-5">
+                    <table class="table table-bordered">
+                        <thead style="background-color: #64b5f6; color: white;">
+                            <tr>
+                                <th rowspan="2" style="vertical-align: middle;">Stat</th>
+                                <th rowspan="2" style="vertical-align: middle; background-color: #64b5f6;">Base</th>
+                                <th colspan="2" class="text-center">Range</th>
+                            </tr>
+                            <tr>
+                                <th>At Lv. 50</th>
+                                <th>At Lv. 100</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="background-color: #c8e6c9;">
+                                <td><strong>HP:</strong></td>
+                                <td style="background-color: #c8e6c9; color: black;"><strong>72</strong></td>
+                                <td>132 - 179</td>
+                                <td>254 - 348</td>
+                            </tr>
+                            <tr style="background-color: #fff9c4;">
+                                <td><strong>Attack:</strong></td>
+                                <td style="background-color: #fff9c4; color: black;"><strong>125</strong></td>
+                                <td>117 - 194</td>
+                                <td>229 - 383</td>
+                            </tr>
+                            <tr style="background-color: #ffccbc;">
+                                <td><strong>Defense:</strong></td>
+                                <td style="background-color: #ffccbc; color: black;"><strong>77</strong></td>
+                                <td>73 - 141</td>
+                                <td>143 - 278</td>
+                            </tr>
+                            <tr style="background-color: #b3e5fc;">
+                                <td><strong>Sp. Atk:</strong></td>
+                                <td style="background-color: #b3e5fc; color: black;"><strong>133</strong></td>
+                                <td>124 - 203</td>
+                                <td>243 - 401</td>
+                            </tr>
+                            <tr style="background-color: #d1c4e9;">
+                                <td><strong>Sp. Def:</strong></td>
+                                <td style="background-color: #d1c4e9; color: black;"><strong>81</strong></td>
+                                <td>77 - 146</td>
+                                <td>150 - 287</td>
+                            </tr>
+                            <tr style="background-color: #f8bbd0;">
+                                <td><strong>Speed:</strong></td>
+                                <td style="background-color: #f8bbd0; color: black;"><strong>142</strong></td>
+                                <td>132 - 213</td>
+                                <td>260 - 421</td>
+                            </tr>
+                            <tr style="background-color: #90caf9;">
+                                <td><strong>Total:</strong></td>
+                                <td style="background-color: #90caf9; color: black;"><strong>630</strong></td>
+                                <td colspan="2"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-muted"><small>Minimum stats are calculated with 0 EVs, IVs of 0, and (if applicable) a hindering nature.<br>
+                    Maximum stats are calculated with 252 EVs, IVs of 31, and (if applicable) a helpful nature.</small></p>
+                </div>
+                
+                <!-- Ash-Greninja Stats -->
+                <h3 class="mt-5">Ash-Greninja</h3>
+                <div class="table-responsive mb-5">
+                    <table class="table table-bordered">
+                        <thead style="background-color: #64b5f6; color: white;">
+                            <tr>
+                                <th rowspan="2" style="vertical-align: middle;">Stat</th>
+                                <th rowspan="2" style="vertical-align: middle; background-color: #64b5f6;">Base</th>
+                                <th colspan="2" class="text-center">Range</th>
+                            </tr>
+                            <tr>
+                                <th>At Lv. 50</th>
+                                <th>At Lv. 100</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="background-color: #c8e6c9;">
+                                <td><strong>HP:</strong></td>
+                                <td style="background-color: #c8e6c9; color: black;"><strong>72</strong></td>
+                                <td>132 - 179</td>
+                                <td>254 - 348</td>
+                            </tr>
+                            <tr style="background-color: #fff9c4;">
+                                <td><strong>Attack:</strong></td>
+                                <td style="background-color: #fff9c4; color: black;"><strong>145</strong></td>
+                                <td>135 - 216</td>
+                                <td>265 - 427</td>
+                            </tr>
+                            <tr style="background-color: #ffccbc;">
+                                <td><strong>Defense:</strong></td>
+                                <td style="background-color: #ffccbc; color: black;"><strong>67</strong></td>
+                                <td>64 - 130</td>
+                                <td>125 - 256</td>
+                            </tr>
+                            <tr style="background-color: #b3e5fc;">
+                                <td><strong>Sp. Atk:</strong></td>
+                                <td style="background-color: #b3e5fc; color: black;"><strong>153</strong></td>
+                                <td>142 - 225</td>
+                                <td>279 - 445</td>
+                            </tr>
+                            <tr style="background-color: #d1c4e9;">
+                                <td><strong>Sp. Def:</strong></td>
+                                <td style="background-color: #d1c4e9; color: black;"><strong>71</strong></td>
+                                <td>68 - 135</td>
+                                <td>132 - 265</td>
+                            </tr>
+                            <tr style="background-color: #f8bbd0;">
+                                <td><strong>Speed:</strong></td>
+                                <td style="background-color: #f8bbd0; color: black;"><strong>132</strong></td>
+                                <td>123 - 202</td>
+                                <td>242 - 399</td>
+                            </tr>
+                            <tr style="background-color: #90caf9;">
+                                <td><strong>Total:</strong></td>
+                                <td style="background-color: #90caf9; color: black;"><strong>640</strong></td>
+                                <td colspan="2"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-muted"><small>Minimum stats are calculated with 0 EVs, IVs of 0, and (if applicable) a hindering nature.<br>
+                    Maximum stats are calculated with 252 EVs, IVs of 31, and (if applicable) a helpful nature.</small></p>
+                </div>
+                
+                <h3>Type Effectiveness</h3>
+                <div class="table-responsive">
+                    <table class="table table-bordered text-center">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Weaknesses (2x damage)</th>
+                                <th>Resistances (0.5x damage)</th>
+                                <th>Immunity (0x damage)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="background-color: white;">
+                                    <span class="badge type-fighting m-1">Fighting</span>
+                                    <span class="badge type-bug m-1">Bug</span>
+                                    <span class="badge type-grass m-1">Grass</span>
+                                    <span class="badge type-electric m-1">Electric</span>
+                                    <span class="badge type-fairy m-1">Fairy</span>
+                                </td>
+                                <td style="background-color: white;">
+                                    <span class="badge type-ghost m-1">Ghost</span>
+                                    <span class="badge type-steel m-1">Steel</span>
+                                    <span class="badge type-fire m-1">Fire</span>
+                                    <span class="badge type-water m-1">Water</span>
+                                    <span class="badge type-ice m-1">Ice</span>
+                                    <span class="badge type-dark m-1">Dark</span>
+                                </td>
+                                <td style="background-color: white;">
+                                    <span class="badge type-psychic m-1">Psychic</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+        <section id="moves">
+            <div class="container">
+                <h2 class="mb-4"><i class="bi bi-lightning-fill"></i> Signature Move</h2>
+                <div class="card">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="images/Water_Shuriken.gif" class="img-fluid rounded-start" alt="Water Shuriken">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <h3 class="card-title">Water Shuriken</h3>
+                                <p class="card-text">
+                                    <strong>Type:</strong> <span class="badge type-water">Water</span><br>
+                                    <strong>Category:</strong> Special<br>
+                                    <strong>PP:</strong> 20 (max. 32)<br>
+                                    <strong>Power:</strong> 15 (hits 2-5 times); 20: Ash-Greninja<br>
+                                    <strong>Accuracy:</strong> 100%<br>
+                                    <strong>Priority:</strong> +1 (moves first)<br>
+                                </p>
+                                <p class="card-text">
+                                    X/Y: The user hits the target with throwing stars two to five times in a row. This move always goes first.
+                                </p>
+                                <p class="fst-italic">
+                                    Legend: Z-A The user attacks with five throwing stars formed from mucus, launched one after the other.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Problem 1: <aside> -->
+                <aside class="mt-4 p-4 bg-light border-start border-primary border-5 rounded">
+                    <h4 class="text-primary"><i class="bi bi-info-circle"></i> Ninja Move</h4>
+                    <p class="mb-0">
+                        <strong>Water Shuriken</strong> is a move that can only be learned by <strong>two Pokémon</strong> by leveling up in all Pokémon game series: 
+                    </p>
+                    <div class="d-flex justify-content-around mt-3">
+                        <div class="text-center">
+                            <img src="images/Accelgor.png.webp" alt="Accelgor" style="max-height: 120px;">
+                            <p class="mb-0 mt-2"><strong>Accelgor</strong></p>
+                            <small class="text-muted">#617 Bug</small>
+                        </div>
+                        <div class="text-center">
+                            <img src="images/Greninja.png" alt="Greninja" style="max-height: 120px;">
+                            <p class="mb-0 mt-2"><strong>Greninja</strong></p>
+                            <small class="text-muted">#658 Water/Dark</small>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+        
+        <!-- Problem 4 & 5 & 6: Comments section with form -->
+        <section id="comments">
+            <div class="container">
+                <h2 class="mb-4"><i class="bi bi-chat-dots-fill"></i> Comments</h2>
+                
+                <!-- Problem 4: Collecting comments -->
+                <div class="card mb-4">
+                    <div class="card-body">
+                        <h4>Leave a Comment</h4>
+                        <form id="comment-form">
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Color *</label>
+                                <div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="color" id="color-red" value="red" required>
+                                        <label class="form-check-label" for="color-red">Red</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="color" id="color-green" value="green">
+                                        <label class="form-check-label" for="color-green">Green</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="color" id="color-yellow" value="yellow">
+                                        <label class="form-check-label" for="color-yellow">Yellow</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="color" id="color-blue" value="blue">
+                                        <label class="form-check-label" for="color-blue">Blue</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="comment-text" class="form-label">Comment *</label>
+                                <textarea class="form-control" id="comment-text" name="comment" rows="4" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-send"></i> Add Comment
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Comments display area -->
+                <div id="comments-list">
+                <!-- Work in .js-->
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Problem 3 Task 3: Bootstrap Modal -->
+    <div class="modal fade" id="timeModal" tabindex="-1" aria-labelledby="timeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="timeModalLabel"><i class="bi bi-clock"></i> Current Time</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <h3 id="current-time-display"></h3>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Problem 3 Task 2: Spotlight Area -->
+    <div id="spotlight-area" class="spotlight-container">
+        <h5><i class="bi bi-star-fill"></i> Spotlight</h5>
+        <div id="spotlight-items">
+            <!-- User input items will be added here -->
+        </div>
+    </div>
+    
+    <!-- Problem 1: <footer> -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; Greninja Fan Page in 2025 by Tiger228. All Pokémon content & images © Nintendo/Game Freak.</p>
+            <p>
+                <!-- Problem 1: Hyperlink -->
+                Reference: <a href="https://bulbapedia.bulbagarden.net/wiki/Greninja_(Pokémon)" target="_blank" class="text-white">Bulbapedia - Greninja</a>
+            </p>
+            <!-- Problem 7E: Duration Timer -->
+            <div id="duration-timer" style="margin-top: 15px; font-size: 14px; color: #90caf9;">
+                Duration of Stay: 00:00:00
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+    <!-- Problem 7E: TypeScript Timer and compiled to JavaScript -->
+    <script src="(Optional)  Problem 2E & 7E/timer.js"></script>
+</body>
+</html>
